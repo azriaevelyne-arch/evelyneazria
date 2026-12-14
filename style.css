@@ -111,3 +111,11 @@ footer{text-align:center;padding:28px 18px;color:var(--gris);font-size:.9rem;bor
 .videos video{flex:0 0 min(62vw,260px);aspect-ratio:9/16;object-fit:cover;border-radius:16px;scroll-snap-align:start;background:var(--or-clair)}
 form .bouton.ligne{margin-top:12px}
 .statut{text-align:center;margin-top:12px;font-weight:600;color:var(--or-fonce);min-height:1.5em}
+
+/* WhatsApp */
+.wa{width:1.25em;height:1.25em;flex:none}
+.wa-bouton{background:#25d366;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.wa-bouton:hover{background:#1ebe5b}
+.wa-flottant{position:fixed;bottom:18px;inset-inline-end:18px;z-index:15;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.wa-flottant .wa{width:30px;height:30px}
+.wa-flottant:hover{background:#1ebe5b}
