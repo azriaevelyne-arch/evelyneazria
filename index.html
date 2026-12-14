@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evelyne Azria — Gâteaux orientaux tunisiens faits main à Jérusalem</title>
+<meta name="claude:search" content="Site vitrine bilingue d&#x27;une pâtissière de gâteaux orientaux tunisiens, avec menu latéral, créations avec prix, prestations, galerie et formulaire de commande. Tons crème et or.">
+<meta name="description" content="Gâteaux orientaux et biscuits tunisiens faits main par Evelyne Azria à Jérusalem : plateaux de biscuits au miel, coffrets de cigares pour Shabbat, tables boutique et événements de henné.">
+<link rel="alternate" hreflang="fr" href="index.html">
+<link rel="alternate" hreflang="he" href="he.html">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Cormorant+Garamond:wght@600&family=Frank+Ruhl+Libre:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="barre">
+    <a href="#accueil" class="logo"><img src="images/logo.png" alt="">Evelyne Azria</a>
+    <a href="he.html" class="langue" lang="he">עברית</a>
+    <button class="menu-btn" id="menu-btn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="panneau">☰</button>
+  </div>
+</header>
+<div class="voile" id="voile"></div>
+<nav class="panneau" id="panneau" aria-label="Menu">
+  <button class="fermer" id="menu-fermer" aria-label="Fermer le menu">✕</button>
+  <a href="#accueil">Accueil</a><a href="#creations">Nos créations</a><a href="#prestations">Prestations</a><a href="#apropos">À propos</a><a href="#galerie">Galerie</a><a href="#commander">Commander</a><a href="#contact">Contact</a>
+  <a href="he.html" class="langue">עברית</a>
+</nav>
+
+<section class="hero" id="accueil">
+  <div class="hero-grille">
+    <div class="hero-texte">
+      <img src="images/logo.png" alt="Evelyne Azria" class="hero-logo">
+      <h1>Gâteaux orientaux tunisiens faits main</h1>
+      <p>Plateaux de biscuits au miel, coffrets pour Shabbat, tables boutique et événements de henné, préparés avec amour à Jérusalem.</p>
+      <div class="boutons">
+        <a href="#commander" class="bouton">Commander</a>
+        <a href="#creations" class="bouton ligne">Voir nos créations</a>
+      </div>
+    </div>
+    <div class="hero-photo"><img src="images/plateaux-fete-1.jpg" alt="Création d&#x27;Evelyne Azria"></div>
+  </div>
+</section>
+
+<section class="clair" id="creations">
+  <div class="cadre">
+    <svg class="orne" viewBox="0 0 90 12" aria-hidden="true"><path d="M0 6h36M54 6h36" stroke="#b8862f" stroke-width="1"/><path d="M45 0l6 6-6 6-6-6z" fill="#b8862f"/></svg><h2>Nos créations</h2>
+    <p class="intro">Chaque plateau est préparé à la main, sur commande, selon les recettes de la tradition tunisienne.</p>
+    <div class="produits">
+      <article class="produit">
+        <img src="images/plateau-evelyne-1.jpg" alt="Plateaux de biscuits au miel" loading="lazy">
+        <div class="produit-corps">
+          <h3>Plateaux de biscuits au miel</h3>
+          <p>Plateaux décorés de gâteaux tunisiens : debla, yoyo, makroud, cigares, harissa, montecao et bien d&#x27;autres.</p>
+          <div class="prix">160 à 190 ₪<small>le plateau, selon la composition</small></div>
+          <a href="#commander" class="bouton" data-produit="Plateaux de biscuits au miel">Commander</a>
+        </div>
+      </article>
+      <article class="produit">
+        <img src="images/cigares-grenades.jpg" alt="Coffret cigares pour Shabbat" loading="lazy">
+        <div class="produit-corps">
+          <h3>Coffret cigares pour Shabbat</h3>
+          <p>Cigares croustillants au miel, décorés de pistache, dans un joli coffret doré, parfaits pour la table du Shabbat.</p>
+          <div class="prix">10 cigares : 75 ₪<small>15 cigares : 110 ₪</small></div>
+          <a href="#commander" class="bouton" data-produit="Coffret cigares pour Shabbat">Commander</a>
+        </div>
+      </article>
+      <article class="produit">
+        <img src="images/table-boutique-2.jpg" alt="Table boutique" loading="lazy">
+        <div class="produit-corps">
+          <h3>Table boutique</h3>
+          <p>Une table de douceurs sur mesure pour vos réceptions : biscuits tunisiens, meringues, dattes fourrées, pièce montée…</p>
+          <div class="prix">Sur devis<small>contactez-nous pour les détails et le prix</small></div>
+          <a href="#commander" class="bouton" data-produit="Table boutique">Commander</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="prestations">
+  <div class="cadre">
+    <svg class="orne" viewBox="0 0 90 12" aria-hidden="true"><path d="M0 6h36M54 6h36" stroke="#b8862f" stroke-width="1"/><path d="M45 0l6 6-6 6-6-6z" fill="#b8862f"/></svg><h2>Prestations</h2>
+    <p class="intro">Pour vos fêtes, vos réceptions et vos moments en famille.</p>
+    <div class="prestations"><div class="prestation"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6c3 7 10 9 10 17a10 10 0 0 1-20 0c0-8 7-10 10-17z"/><circle cx="24" cy="25" r="3"/><path d="M14 40h20"/></svg><h3>Événements de henné</h3><p>Plateaux et tables de gâteaux orientaux pour une soirée de henné réussie.</p></div><div class="prestation"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22h36M10 22l-3 18M38 22l3 18M24 22v18"/><path d="M14 22c0-5 4-9 10-9s10 4 10 9"/><path d="M24 13V8"/></svg><h3>Table boutique</h3><p>Mise en scène complète d&#x27;une table de douceurs, adaptée à votre événement.</p></div><div class="prestation"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20h4v20h-4zM28 20h4v20h-4z"/><path d="M18 8c2 3 2 6 0 8-2-2-2-5 0-8zM30 8c2 3 2 6 0 8-2-2-2-5 0-8z"/><path d="M10 40h28"/></svg><h3>Shabbat et fêtes</h3><p>Coffrets et plateaux prêts à servir pour le Shabbat et les fêtes juives.</p></div><div class="prestation"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="18" width="32" height="22" rx="2"/><path d="M6 18h36M24 18v22"/><path d="M24 18c-4-8-12-8-11-3s11 3 11 3zM24 18c4-8 12-8 11-3s-11 3-11 3z"/></svg><h3>Cadeaux</h3><p>Plateaux emballés et décorés, à offrir pour toutes les occasions.</p></div></div>
+  </div>
+</section>
+
+<section class="clair" id="apropos">
+  <div class="cadre apropos">
+    <img src="images/plateau-evelyne-2.jpg" alt="Création d&#x27;Evelyne Azria" loading="lazy">
+    <div>
+      <h2>À propos</h2>
+      <p>Evelyne a appris l&#x27;art des gâteaux tunisiens auprès de sa belle-mère, Alice Azria, qui lui a transmis ses recettes et son savoir-faire.</p><p>Aujourd&#x27;hui, elle perpétue cette tradition familiale et prépare à la main des gâteaux orientaux et des biscuits tunisiens : debla, yoyo, makroud, cigares au miel et à la pistache, montecao…</p><p>Tout est fait sur commande à Jérusalem, avec soin et le sens du détail, jusqu&#x27;à la présentation des plateaux.</p>
+    </div>
+  </div>
+</section>
+
+<section id="galerie">
+  <div class="cadre">
+    <svg class="orne" viewBox="0 0 90 12" aria-hidden="true"><path d="M0 6h36M54 6h36" stroke="#b8862f" stroke-width="1"/><path d="M45 0l6 6-6 6-6-6z" fill="#b8862f"/></svg><h2>Galerie</h2>
+    <p class="intro">Touchez une photo pour l&#x27;agrandir.</p>
+    <div class="galerie"><button type="button"><img src="images/plateau-evelyne-1.jpg" alt="Création d&#x27;Evelyne Azria" loading="lazy"></button><button type="button"><img src="images/plateau-roses-cigares.jpg" alt="Création d&#x27;Evelyne Azria" loading="lazy"></button><button type="button"><img src="images/yoyo-harissa.jpg" alt="Création d&#x27;Evelyne Azria" loading="lazy"></button><button type="button"><img src="images/makroud-cigares.jpg" alt="Création d&#x27;Evelyne Azria" loading="lazy"></button><button type="button"><img src="images/harissa.jpg" alt="Création d&#x27;Evelyne Azria" loading="lazy"></button><button type="button"><img src="images/plateaux-emballes.jpg" alt="Création d&#x27;Evelyne Azria" loading="lazy"></button><button type="button"><img src="images/yoyo-cigares.jpg" alt="Création d&#x27;Evelyne Azria" loading="lazy"></button><button type="button"><img src="images/assiette-melange.jpg" alt="Création d&#x27;Evelyne Azria" loading="lazy"></button><button type="button"><img src="images/plateau-roses.jpg" alt="Création d&#x27;Evelyne Azria" loading="lazy"></button><button type="button"><img src="images/plateau-evelyne-2.jpg" alt="Création d&#x27;Evelyne Azria" loading="lazy"></button><button type="button"><img src="images/plateaux-fete-1.jpg" alt="Création d&#x27;Evelyne Azria" loading="lazy"></button><button type="button"><img src="images/cigares-grenades.jpg" alt="Création d&#x27;Evelyne Azria" loading="lazy"></button><button type="button"><img src="images/table-boutique-1.jpg" alt="Création d&#x27;Evelyne Azria" loading="lazy"></button><button type="button"><img src="images/plateaux-dores.jpg" alt="Création d&#x27;Evelyne Azria" loading="lazy"></button><button type="button"><img src="images/assortiment.jpg" alt="Création d&#x27;Evelyne Azria" loading="lazy"></button><button type="button"><img src="images/cigares-shabbat.jpg" alt="Création d&#x27;Evelyne Azria" loading="lazy"></button><button type="button"><img src="images/table-boutique-2.jpg" alt="Création d&#x27;Evelyne Azria" loading="lazy"></button><button type="button"><img src="images/plateaux-fete-2.jpg" alt="Création d&#x27;Evelyne Azria" loading="lazy"></button><button type="button"><img src="images/cigares-plateaux.jpg" alt="Création d&#x27;Evelyne Azria" loading="lazy"></button><button type="button"><img src="images/table-plateaux.jpg" alt="Création d&#x27;Evelyne Azria" loading="lazy"></button><button type="button"><img src="images/cigares-pistache.jpg" alt="Création d&#x27;Evelyne Azria" loading="lazy"></button></div>
+    <h3 class="sous-titre">En vidéo</h3>
+    <div class="videos"><video src="videos/video-1.mp4" poster="videos/video-1.jpg" muted loop playsinline autoplay preload="none"></video><video src="videos/video-2.mp4" poster="videos/video-2.jpg" muted loop playsinline autoplay preload="none"></video><video src="videos/video-3.mp4" poster="videos/video-3.jpg" muted loop playsinline autoplay preload="none"></video><video src="videos/video-4.mp4" poster="videos/video-4.jpg" muted loop playsinline autoplay preload="none"></video><video src="videos/video-5.mp4" poster="videos/video-5.jpg" muted loop playsinline autoplay preload="none"></video></div>
+  </div>
+</section>
+<div class="zoom" id="zoom"><img alt=""></div>
+
+<section class="clair" id="commander">
+  <div class="cadre">
+    <svg class="orne" viewBox="0 0 90 12" aria-hidden="true"><path d="M0 6h36M54 6h36" stroke="#b8862f" stroke-width="1"/><path d="M45 0l6 6-6 6-6-6z" fill="#b8862f"/></svg><h2>Commander</h2>
+    <p class="intro">Remplissez le formulaire : Evelyne vous recontacte pour confirmer la commande et le prix.</p>
+    <form name="commande" method="POST" action="merci.html" data-netlify="true" netlify-honeypot="piege">
+      <input type="hidden" name="form-name" value="commande">
+      <input type="hidden" name="langue" value="fr">
+      <p class="cache"><label>Ne pas remplir <input name="piege"></label></p>
+      <div class="deux">
+        <div><label for="nom">Nom et prénom</label><input id="nom" name="nom" required autocomplete="name"></div>
+        <div><label for="tel">Téléphone</label><input id="tel" name="telephone" type="tel" required autocomplete="tel" dir="ltr"></div>
+      </div>
+      <label for="email">E-mail (facultatif)</label>
+      <input id="email" name="email" type="email" autocomplete="email" dir="ltr">
+      <label for="produit">Produit</label>
+      <select id="produit" name="produit" required>
+        <option value="">— Choisir —</option><option value="Plateaux de biscuits au miel">Plateaux de biscuits au miel</option><option value="Coffret cigares pour Shabbat">Coffret cigares pour Shabbat</option><option value="Table boutique">Table boutique</option>
+        <option value="Autre demande">Autre demande</option>
+      </select>
+      <div class="deux">
+        <div><label for="quantite">Quantité (plateaux ou coffrets)</label><input id="quantite" name="quantite" type="number" min="1" max="200" value="1" required></div>
+        <div><label for="date">Date souhaitée</label><input id="date" name="date" type="date" required></div>
+      </div>
+      <label>Retrait ou livraison</label>
+      <div class="choix">
+        <label><input type="radio" name="mode" value="Retrait" checked> Retrait</label>
+        <label><input type="radio" name="mode" value="Livraison"> Livraison</label>
+      </div>
+      <div id="bloc-adresse">
+        <label for="adresse">Adresse de livraison</label>
+        <input id="adresse" name="adresse" autocomplete="street-address">
+      </div>
+      <label for="message">Précisions (événement, nombre d&#x27;invités, allergies…)</label>
+      <textarea id="message" name="message" rows="4"></textarea>
+      <button type="submit" class="bouton">Envoyer ma commande</button>
+      <p class="petit">Aucun paiement en ligne : la commande est confirmée par téléphone ou WhatsApp.</p>
+    </form>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="cadre">
+    <svg class="orne" viewBox="0 0 90 12" aria-hidden="true"><path d="M0 6h36M54 6h36" stroke="#b8862f" stroke-width="1"/><path d="M45 0l6 6-6 6-6-6z" fill="#b8862f"/></svg><h2>Contact</h2>
+    <p>Jérusalem</p>
+    <a class="tel" href="tel:+972507776426">050-777-6426</a>
+    <div class="boutons">
+      <a class="bouton" href="https://wa.me/972507776426">Écrire sur WhatsApp</a>
+      <a class="bouton ligne" href="https://wa.me/c/972507776426">Voir le catalogue WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<footer>© <span id="annee"></span> Evelyne Azria — Gâteaux orientaux tunisiens faits main, Jérusalem</footer>
+<script src="script.js"></script>
+</body>
+</html>

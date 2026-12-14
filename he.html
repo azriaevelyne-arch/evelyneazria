@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evelyne Azria — עוגיות טוניסאיות בעבודת יד, ירושלים</title>
+<meta name="claude:search" content="אתר תדמית דו־לשוני של עוגיות טוניסאיות בעבודת יד, עם תפריט צד, יצירות ומחירים, שירותים, גלריה וטופס הזמנה. גוונים של שמנת וזהב.">
+<meta name="description" content="עוגיות טוניסאיות ועוגות מזרחיות בעבודת יד של אוולין עזריה בירושלים: מגשי עוגיות דבש, מארזי סיגרים לשבת, עיצוב שולחן בוטיק ואירועי חינה.">
+<link rel="alternate" hreflang="fr" href="index.html">
+<link rel="alternate" hreflang="he" href="he.html">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Cormorant+Garamond:wght@600&family=Frank+Ruhl+Libre:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="barre">
+    <a href="#accueil" class="logo"><img src="images/logo.png" alt="">Evelyne Azria</a>
+    <a href="index.html" class="langue" lang="fr">Français</a>
+    <button class="menu-btn" id="menu-btn" aria-label="פתיחת התפריט" aria-expanded="false" aria-controls="panneau">☰</button>
+  </div>
+</header>
+<div class="voile" id="voile"></div>
+<nav class="panneau" id="panneau" aria-label="Menu">
+  <button class="fermer" id="menu-fermer" aria-label="סגירת התפריט">✕</button>
+  <a href="#accueil">דף הבית</a><a href="#creations">היצירות שלנו</a><a href="#prestations">שירותים</a><a href="#apropos">אודות</a><a href="#galerie">גלריה</a><a href="#commander">הזמנה</a><a href="#contact">צור קשר</a>
+  <a href="index.html" class="langue">Français</a>
+</nav>
+
+<section class="hero" id="accueil">
+  <div class="hero-grille">
+    <div class="hero-texte">
+      <img src="images/logo.png" alt="Evelyne Azria" class="hero-logo">
+      <h1>עוגיות טוניסאיות בעבודת יד</h1>
+      <p>מגשי עוגיות דבש, מארזים לשבת, עיצוב שולחן בוטיק ואירועי חינה, באהבה מירושלים.</p>
+      <div class="boutons">
+        <a href="#commander" class="bouton">להזמנה</a>
+        <a href="#creations" class="bouton ligne">ליצירות שלנו</a>
+      </div>
+    </div>
+    <div class="hero-photo"><img src="images/plateaux-fete-1.jpg" alt="יצירה של אוולין עזריה"></div>
+  </div>
+</section>
+
+<section class="clair" id="creations">
+  <div class="cadre">
+    <svg class="orne" viewBox="0 0 90 12" aria-hidden="true"><path d="M0 6h36M54 6h36" stroke="#b8862f" stroke-width="1"/><path d="M45 0l6 6-6 6-6-6z" fill="#b8862f"/></svg><h2>היצירות שלנו</h2>
+    <p class="intro">כל מגש מוכן בעבודת יד, בהזמנה אישית, לפי המתכונים של המסורת הטוניסאית.</p>
+    <div class="produits">
+      <article class="produit">
+        <img src="images/plateau-evelyne-1.jpg" alt="מגשי עוגיות דבש" loading="lazy">
+        <div class="produit-corps">
+          <h3>מגשי עוגיות דבש</h3>
+          <p>מגשי עוגיות טוניסאיות מעוצבים: דבלה, יויו, מקרוד, סיגרים, אריסה, מונטהקאו ועוד.</p>
+          <div class="prix">160–190 ₪<small>למגש, לפי ההרכב</small></div>
+          <a href="#commander" class="bouton" data-produit="Plateaux de biscuits au miel">להזמנה</a>
+        </div>
+      </article>
+      <article class="produit">
+        <img src="images/cigares-grenades.jpg" alt="מארז סיגר לכבוד שבת" loading="lazy">
+        <div class="produit-corps">
+          <h3>מארז סיגר לכבוד שבת</h3>
+          <p>סיגרים פריכים בדבש עם פיסטוק, במארז זהב מהודר, מושלמים לשולחן השבת.</p>
+          <div class="prix">10 סיגרים: 75 ₪<small>15 סיגרים: 110 ₪</small></div>
+          <a href="#commander" class="bouton" data-produit="Coffret cigares pour Shabbat">להזמנה</a>
+        </div>
+      </article>
+      <article class="produit">
+        <img src="images/table-boutique-2.jpg" alt="עיצוב שולחן בוטיק" loading="lazy">
+        <div class="produit-corps">
+          <h3>עיצוב שולחן בוטיק</h3>
+          <p>שולחן מתוקים בעיצוב אישי לאירועים: עוגיות טוניסאיות, מרנג, תמרים ממולאים, קרוקמבוש…</p>
+          <div class="prix">בהצעת מחיר<small>צרו קשר לפרטים ולהצעת מחיר</small></div>
+          <a href="#commander" class="bouton" data-produit="Table boutique">להזמנה</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="prestations">
+  <div class="cadre">
+    <svg class="orne" viewBox="0 0 90 12" aria-hidden="true"><path d="M0 6h36M54 6h36" stroke="#b8862f" stroke-width="1"/><path d="M45 0l6 6-6 6-6-6z" fill="#b8862f"/></svg><h2>שירותים</h2>
+    <p class="intro">לחגים, לאירועים ולרגעים משפחתיים.</p>
+    <div class="prestations"><div class="prestation"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6c3 7 10 9 10 17a10 10 0 0 1-20 0c0-8 7-10 10-17z"/><circle cx="24" cy="25" r="3"/><path d="M14 40h20"/></svg><h3>אירועי חינה</h3><p>מגשים ושולחנות עוגיות מזרחיות לערב חינה מושלם.</p></div><div class="prestation"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22h36M10 22l-3 18M38 22l3 18M24 22v18"/><path d="M14 22c0-5 4-9 10-9s10 4 10 9"/><path d="M24 13V8"/></svg><h3>שולחן בוטיק</h3><p>עיצוב מלא של שולחן מתוקים, מותאם לאירוע שלכם.</p></div><div class="prestation"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20h4v20h-4zM28 20h4v20h-4z"/><path d="M18 8c2 3 2 6 0 8-2-2-2-5 0-8zM30 8c2 3 2 6 0 8-2-2-2-5 0-8z"/><path d="M10 40h28"/></svg><h3>שבת וחגים</h3><p>מארזים ומגשים מוכנים להגשה לשבת ולחגים.</p></div><div class="prestation"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="18" width="32" height="22" rx="2"/><path d="M6 18h36M24 18v22"/><path d="M24 18c-4-8-12-8-11-3s11 3 11 3zM24 18c4-8 12-8 11-3s-11 3-11 3z"/></svg><h3>מתנות</h3><p>מגשים ארוזים ומעוצבים, מתנה לכל אירוע.</p></div></div>
+  </div>
+</section>
+
+<section class="clair" id="apropos">
+  <div class="cadre apropos">
+    <img src="images/plateau-evelyne-2.jpg" alt="יצירה של אוולין עזריה" loading="lazy">
+    <div>
+      <h2>אודות</h2>
+      <p>אוולין למדה את סודות העוגיות הטוניסאיות מחמותה, אליס עזריה, שהעבירה לה את המתכונים ואת הידע שלה.</p><p>היום היא ממשיכה את המסורת המשפחתית ומכינה בעבודת יד עוגיות טוניסאיות ועוגות מזרחיות: דבלה, יויו, מקרוד, סיגרים בדבש ופיסטוק, מונטהקאו…</p><p>הכול מוכן בהזמנה בירושלים, בהקפדה ובתשומת לב לכל פרט, עד העיצוב של המגש.</p>
+    </div>
+  </div>
+</section>
+
+<section id="galerie">
+  <div class="cadre">
+    <svg class="orne" viewBox="0 0 90 12" aria-hidden="true"><path d="M0 6h36M54 6h36" stroke="#b8862f" stroke-width="1"/><path d="M45 0l6 6-6 6-6-6z" fill="#b8862f"/></svg><h2>גלריה</h2>
+    <p class="intro">לחצו על תמונה להגדלה.</p>
+    <div class="galerie"><button type="button"><img src="images/plateau-evelyne-1.jpg" alt="יצירה של אוולין עזריה" loading="lazy"></button><button type="button"><img src="images/plateau-roses-cigares.jpg" alt="יצירה של אוולין עזריה" loading="lazy"></button><button type="button"><img src="images/yoyo-harissa.jpg" alt="יצירה של אוולין עזריה" loading="lazy"></button><button type="button"><img src="images/makroud-cigares.jpg" alt="יצירה של אוולין עזריה" loading="lazy"></button><button type="button"><img src="images/harissa.jpg" alt="יצירה של אוולין עזריה" loading="lazy"></button><button type="button"><img src="images/plateaux-emballes.jpg" alt="יצירה של אוולין עזריה" loading="lazy"></button><button type="button"><img src="images/yoyo-cigares.jpg" alt="יצירה של אוולין עזריה" loading="lazy"></button><button type="button"><img src="images/assiette-melange.jpg" alt="יצירה של אוולין עזריה" loading="lazy"></button><button type="button"><img src="images/plateau-roses.jpg" alt="יצירה של אוולין עזריה" loading="lazy"></button><button type="button"><img src="images/plateau-evelyne-2.jpg" alt="יצירה של אוולין עזריה" loading="lazy"></button><button type="button"><img src="images/plateaux-fete-1.jpg" alt="יצירה של אוולין עזריה" loading="lazy"></button><button type="button"><img src="images/cigares-grenades.jpg" alt="יצירה של אוולין עזריה" loading="lazy"></button><button type="button"><img src="images/table-boutique-1.jpg" alt="יצירה של אוולין עזריה" loading="lazy"></button><button type="button"><img src="images/plateaux-dores.jpg" alt="יצירה של אוולין עזריה" loading="lazy"></button><button type="button"><img src="images/assortiment.jpg" alt="יצירה של אוולין עזריה" loading="lazy"></button><button type="button"><img src="images/cigares-shabbat.jpg" alt="יצירה של אוולין עזריה" loading="lazy"></button><button type="button"><img src="images/table-boutique-2.jpg" alt="יצירה של אוולין עזריה" loading="lazy"></button><button type="button"><img src="images/plateaux-fete-2.jpg" alt="יצירה של אוולין עזריה" loading="lazy"></button><button type="button"><img src="images/cigares-plateaux.jpg" alt="יצירה של אוולין עזריה" loading="lazy"></button><button type="button"><img src="images/table-plateaux.jpg" alt="יצירה של אוולין עזריה" loading="lazy"></button><button type="button"><img src="images/cigares-pistache.jpg" alt="יצירה של אוולין עזריה" loading="lazy"></button></div>
+    <h3 class="sous-titre">בווידאו</h3>
+    <div class="videos"><video src="videos/video-1.mp4" poster="videos/video-1.jpg" muted loop playsinline autoplay preload="none"></video><video src="videos/video-2.mp4" poster="videos/video-2.jpg" muted loop playsinline autoplay preload="none"></video><video src="videos/video-3.mp4" poster="videos/video-3.jpg" muted loop playsinline autoplay preload="none"></video><video src="videos/video-4.mp4" poster="videos/video-4.jpg" muted loop playsinline autoplay preload="none"></video><video src="videos/video-5.mp4" poster="videos/video-5.jpg" muted loop playsinline autoplay preload="none"></video></div>
+  </div>
+</section>
+<div class="zoom" id="zoom"><img alt=""></div>
+
+<section class="clair" id="commander">
+  <div class="cadre">
+    <svg class="orne" viewBox="0 0 90 12" aria-hidden="true"><path d="M0 6h36M54 6h36" stroke="#b8862f" stroke-width="1"/><path d="M45 0l6 6-6 6-6-6z" fill="#b8862f"/></svg><h2>הזמנה</h2>
+    <p class="intro">מלאו את הטופס, ואוולין תחזור אליכם לאישור ההזמנה והמחיר.</p>
+    <form name="commande" method="POST" action="merci-he.html" data-netlify="true" netlify-honeypot="piege">
+      <input type="hidden" name="form-name" value="commande">
+      <input type="hidden" name="langue" value="he">
+      <p class="cache"><label>לא למלא <input name="piege"></label></p>
+      <div class="deux">
+        <div><label for="nom">שם מלא</label><input id="nom" name="nom" required autocomplete="name"></div>
+        <div><label for="tel">טלפון</label><input id="tel" name="telephone" type="tel" required autocomplete="tel" dir="ltr"></div>
+      </div>
+      <label for="email">אימייל (לא חובה)</label>
+      <input id="email" name="email" type="email" autocomplete="email" dir="ltr">
+      <label for="produit">מוצר</label>
+      <select id="produit" name="produit" required>
+        <option value="">— בחרו —</option><option value="Plateaux de biscuits au miel">מגשי עוגיות דבש</option><option value="Coffret cigares pour Shabbat">מארז סיגר לכבוד שבת</option><option value="Table boutique">עיצוב שולחן בוטיק</option>
+        <option value="Autre demande">בקשה אחרת</option>
+      </select>
+      <div class="deux">
+        <div><label for="quantite">כמות (מגשים או מארזים)</label><input id="quantite" name="quantite" type="number" min="1" max="200" value="1" required></div>
+        <div><label for="date">תאריך מבוקש</label><input id="date" name="date" type="date" required></div>
+      </div>
+      <label>איסוף או משלוח</label>
+      <div class="choix">
+        <label><input type="radio" name="mode" value="Retrait" checked> איסוף</label>
+        <label><input type="radio" name="mode" value="Livraison"> משלוח</label>
+      </div>
+      <div id="bloc-adresse">
+        <label for="adresse">כתובת למשלוח</label>
+        <input id="adresse" name="adresse" autocomplete="street-address">
+      </div>
+      <label for="message">פרטים נוספים (סוג האירוע, מספר אורחים, אלרגיות…)</label>
+      <textarea id="message" name="message" rows="4"></textarea>
+      <button type="submit" class="bouton">שליחת ההזמנה</button>
+      <p class="petit">אין תשלום באתר: ההזמנה מאושרת בטלפון או בוואטסאפ.</p>
+    </form>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="cadre">
+    <svg class="orne" viewBox="0 0 90 12" aria-hidden="true"><path d="M0 6h36M54 6h36" stroke="#b8862f" stroke-width="1"/><path d="M45 0l6 6-6 6-6-6z" fill="#b8862f"/></svg><h2>צור קשר</h2>
+    <p>ירושלים</p>
+    <a class="tel" href="tel:+972507776426">050-777-6426</a>
+    <div class="boutons">
+      <a class="bouton" href="https://wa.me/972507776426">כתבו לנו בוואטסאפ</a>
+      <a class="bouton ligne" href="https://wa.me/c/972507776426">לקטלוג בוואטסאפ</a>
+    </div>
+  </div>
+</section>
+
+<footer>© <span id="annee"></span> Evelyne Azria — עוגיות טוניסאיות בעבודת יד, ירושלים</footer>
+<script src="script.js"></script>
+</body>
+</html>
