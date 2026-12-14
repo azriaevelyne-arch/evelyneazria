@@ -39,5 +39,25 @@
   }));
   zoom.addEventListener('click', () => zoom.classList.remove('ouvert'));
 
+  // Commande : ouvre WhatsApp avec le message prêt
+  const form = document.getElementById('form-commande');
+  form.addEventListener('submit', ev => {
+    ev.preventDefault();
+    if (!form.reportValidity()) return;
+    const lignes = [form.dataset.entete, ''];
+    const texte = el => (form.querySelector(`label[for="${el.id}"]`)?.textContent || el.name).trim();
+    form.querySelectorAll('input:not([type=radio]), select, textarea').forEach(el => {
+      let v = el.tagName === 'SELECT' ? el.options[el.selectedIndex].text : el.value.trim();
+      if (el.type === 'date' && v) v = v.split('-').reverse().join('/');
+      if (v && !(el.id === 'adresse' && !adr.required)) lignes.push(`${texte(el)} : ${v}`);
+    });
+    const mode = form.querySelector('input[name=mode]:checked');
+    const groupe = mode.closest('.choix').previousElementSibling.textContent.trim();
+    lignes.splice(lignes.length - (form.message.value.trim() ? 1 : 0), 0, `${groupe} : ${mode.parentElement.textContent.trim()}`);
+    const url = 'https://wa.me/972507776426?text=' + encodeURIComponent(lignes.join('\n'));
+    const w = window.open(url, '_blank');
+    if (!w) location.href = url;
+  });
+
   document.getElementById('annee').textContent = new Date().getFullYear();
 }

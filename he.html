@@ -112,11 +112,8 @@
 <section class="clair" id="commander">
   <div class="cadre">
     <svg class="orne" viewBox="0 0 90 12" aria-hidden="true"><path d="M0 6h36M54 6h36" stroke="#b8862f" stroke-width="1"/><path d="M45 0l6 6-6 6-6-6z" fill="#b8862f"/></svg><h2>הזמנה</h2>
-    <p class="intro">מלאו את הטופס, ואוולין תחזור אליכם לאישור ההזמנה והמחיר.</p>
-    <form name="commande" method="POST" action="merci-he.html" data-netlify="true" netlify-honeypot="piege">
-      <input type="hidden" name="form-name" value="commande">
-      <input type="hidden" name="langue" value="he">
-      <p class="cache"><label>לא למלא <input name="piege"></label></p>
+    <p class="intro">מלאו את הטופס ושלחו אותו בוואטסאפ בלחיצה אחת.</p>
+    <form id="form-commande" data-entete="הזמנה חדשה מהאתר של אוולין עזריה" novalidate>
       <div class="deux">
         <div><label for="nom">שם מלא</label><input id="nom" name="nom" required autocomplete="name"></div>
         <div><label for="tel">טלפון</label><input id="tel" name="telephone" type="tel" required autocomplete="tel" dir="ltr"></div>
@@ -143,8 +140,8 @@
       </div>
       <label for="message">פרטים נוספים (סוג האירוע, מספר אורחים, אלרגיות…)</label>
       <textarea id="message" name="message" rows="4"></textarea>
-      <button type="submit" class="bouton">שליחת ההזמנה</button>
-      <p class="petit">אין תשלום באתר: ההזמנה מאושרת בטלפון או בוואטסאפ.</p>
+      <button type="submit" class="bouton">שליחת ההזמנה בוואטסאפ</button>
+      <p class="petit">וואטסאפ ייפתח עם ההזמנה כבר כתובה, רק ללחוץ על שליחה. אוולין תחזור אליכם לאישור ההזמנה והמחיר.</p>
     </form>
   </div>
 </section>

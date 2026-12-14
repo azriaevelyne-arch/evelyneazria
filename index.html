@@ -112,11 +112,8 @@
 <section class="clair" id="commander">
   <div class="cadre">
     <svg class="orne" viewBox="0 0 90 12" aria-hidden="true"><path d="M0 6h36M54 6h36" stroke="#b8862f" stroke-width="1"/><path d="M45 0l6 6-6 6-6-6z" fill="#b8862f"/></svg><h2>Commander</h2>
-    <p class="intro">Remplissez le formulaire : Evelyne vous recontacte pour confirmer la commande et le prix.</p>
-    <form name="commande" method="POST" action="merci.html" data-netlify="true" netlify-honeypot="piege">
-      <input type="hidden" name="form-name" value="commande">
-      <input type="hidden" name="langue" value="fr">
-      <p class="cache"><label>Ne pas remplir <input name="piege"></label></p>
+    <p class="intro">Remplissez le formulaire, puis envoyez-le sur WhatsApp en un clic.</p>
+    <form id="form-commande" data-entete="Nouvelle commande depuis le site Evelyne Azria" novalidate>
       <div class="deux">
         <div><label for="nom">Nom et prénom</label><input id="nom" name="nom" required autocomplete="name"></div>
         <div><label for="tel">Téléphone</label><input id="tel" name="telephone" type="tel" required autocomplete="tel" dir="ltr"></div>
@@ -143,8 +140,8 @@
       </div>
       <label for="message">Précisions (événement, nombre d&#x27;invités, allergies…)</label>
       <textarea id="message" name="message" rows="4"></textarea>
-      <button type="submit" class="bouton">Envoyer ma commande</button>
-      <p class="petit">Aucun paiement en ligne : la commande est confirmée par téléphone ou WhatsApp.</p>
+      <button type="submit" class="bouton">Envoyer ma commande sur WhatsApp</button>
+      <p class="petit">WhatsApp s&#x27;ouvre avec votre commande déjà écrite : il suffit d&#x27;appuyer sur Envoyer. Evelyne vous répond pour confirmer la commande et le prix.</p>
     </form>
   </div>
 </section>
