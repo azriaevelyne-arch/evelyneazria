@@ -119,3 +119,10 @@ form .bouton.ligne{margin-top:12px}
 .wa-flottant{position:fixed;bottom:18px;inset-inline-end:18px;z-index:15;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.25)}
 .wa-flottant .wa{width:30px;height:30px}
 .wa-flottant:hover{background:#1ebe5b}
+.ligne-tel{display:flex;align-items:center;justify-content:center;gap:12px;margin:8px 0 22px}
+.ligne-tel .tel{margin:0}
+.wa-mini{width:40px;height:40px;border-radius:50%;background:#25d366;color:#fff;display:inline-flex;align-items:center;justify-content:center}
+.wa-mini .wa{width:24px;height:24px}
+.wa-ligne{display:inline-flex;align-items:center;gap:8px}
+.wa-ligne .wa{color:#25d366}
+footer{padding-bottom:90px}
