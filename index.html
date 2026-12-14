@@ -112,7 +112,7 @@
 <section class="clair" id="commander">
   <div class="cadre">
     <svg class="orne" viewBox="0 0 90 12" aria-hidden="true"><path d="M0 6h36M54 6h36" stroke="#b8862f" stroke-width="1"/><path d="M45 0l6 6-6 6-6-6z" fill="#b8862f"/></svg><h2>Commander</h2>
-    <p class="intro">Remplissez le formulaire, puis envoyez-le sur WhatsApp en un clic.</p>
+    <p class="intro">Remplissez le formulaire, puis envoyez-le sur WhatsApp ou par e-mail.</p>
     <form id="form-commande" data-entete="Nouvelle commande depuis le site Evelyne Azria" novalidate>
       <div class="deux">
         <div><label for="nom">Nom et prénom</label><input id="nom" name="nom" required autocomplete="name"></div>
@@ -141,7 +141,9 @@
       <label for="message">Précisions (événement, nombre d&#x27;invités, allergies…)</label>
       <textarea id="message" name="message" rows="4"></textarea>
       <button type="submit" class="bouton">Envoyer ma commande sur WhatsApp</button>
-      <p class="petit">WhatsApp s&#x27;ouvre avec votre commande déjà écrite : il suffit d&#x27;appuyer sur Envoyer. Evelyne vous répond pour confirmer la commande et le prix.</p>
+      <button type="button" id="btn-email" class="bouton ligne" data-ok="Merci ! Votre demande a bien été envoyée par e-mail. Evelyne vous recontacte très vite." data-err="L&#x27;envoi n&#x27;a pas fonctionné. Merci de réessayer ou d&#x27;utiliser WhatsApp." data-envoi="Envoi en cours…">Ou envoyer par e-mail</button>
+      <p class="statut" id="statut-email" role="status" aria-live="polite"></p>
+      <p class="petit">Avec WhatsApp, votre commande est déjà écrite : il suffit d&#x27;appuyer sur Envoyer. Vous pouvez aussi l&#x27;envoyer par e-mail. Evelyne vous répond pour confirmer la commande et le prix.</p>
     </form>
   </div>
 </section>

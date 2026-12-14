@@ -109,3 +109,5 @@ footer{text-align:center;padding:28px 18px;color:var(--gris);font-size:.9rem;bor
 .sous-titre{text-align:center;font-size:1.7rem;color:var(--or-fonce);margin:44px 0 18px}
 .videos{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
 .videos video{flex:0 0 min(62vw,260px);aspect-ratio:9/16;object-fit:cover;border-radius:16px;scroll-snap-align:start;background:var(--or-clair)}
+form .bouton.ligne{margin-top:12px}
+.statut{text-align:center;margin-top:12px;font-weight:600;color:var(--or-fonce);min-height:1.5em}

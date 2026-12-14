@@ -39,11 +39,9 @@
   }));
   zoom.addEventListener('click', () => zoom.classList.remove('ouvert'));
 
-  // Commande : ouvre WhatsApp avec le message prêt
+  // Commande : construit le message (WhatsApp ou e-mail)
   const form = document.getElementById('form-commande');
-  form.addEventListener('submit', ev => {
-    ev.preventDefault();
-    if (!form.reportValidity()) return;
+  const lignesCommande = () => {
     const lignes = [form.dataset.entete, ''];
     const texte = el => (form.querySelector(`label[for="${el.id}"]`)?.textContent || el.name).trim();
     form.querySelectorAll('input:not([type=radio]), select, textarea').forEach(el => {
@@ -54,9 +52,45 @@
     const mode = form.querySelector('input[name=mode]:checked');
     const groupe = mode.closest('.choix').previousElementSibling.textContent.trim();
     lignes.splice(lignes.length - (form.message.value.trim() ? 1 : 0), 0, `${groupe} : ${mode.parentElement.textContent.trim()}`);
-    const url = 'https://wa.me/972507776426?text=' + encodeURIComponent(lignes.join('\n'));
+    return lignes;
+  };
+
+  form.addEventListener('submit', ev => {
+    ev.preventDefault();
+    if (!form.reportValidity()) return;
+    const url = 'https://wa.me/972507776426?text=' + encodeURIComponent(lignesCommande().join('\n'));
     const w = window.open(url, '_blank');
     if (!w) location.href = url;
+  });
+
+  // Envoi par e-mail (Web3Forms)
+  const btnMail = document.getElementById('btn-email');
+  const statut = document.getElementById('statut-email');
+  btnMail.addEventListener('click', async () => {
+    if (!form.reportValidity()) return;
+    btnMail.disabled = true;
+    statut.textContent = btnMail.dataset.envoi;
+    try {
+      const rep = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          access_key: '6638e5d0-4ae3-44fa-8b0f-022fcdf2bfae',
+          subject: `${form.dataset.entete} — ${form.nom.value.trim()}`,
+          from_name: 'Site Evelyne Azria',
+          replyto: form.email.value.trim() || undefined,
+          message: lignesCommande().join('\n')
+        })
+      });
+      const res = await rep.json();
+      if (!res.success) throw new Error(res.message);
+      statut.textContent = btnMail.dataset.ok;
+      form.reset();
+    } catch (e) {
+      statut.textContent = btnMail.dataset.err;
+    } finally {
+      btnMail.disabled = false;
+    }
   });
 
   document.getElementById('annee').textContent = new Date().getFullYear();

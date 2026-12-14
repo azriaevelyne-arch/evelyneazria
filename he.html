@@ -112,7 +112,7 @@
 <section class="clair" id="commander">
   <div class="cadre">
     <svg class="orne" viewBox="0 0 90 12" aria-hidden="true"><path d="M0 6h36M54 6h36" stroke="#b8862f" stroke-width="1"/><path d="M45 0l6 6-6 6-6-6z" fill="#b8862f"/></svg><h2>הזמנה</h2>
-    <p class="intro">מלאו את הטופס ושלחו אותו בוואטסאפ בלחיצה אחת.</p>
+    <p class="intro">מלאו את הטופס ושלחו אותו בוואטסאפ או באימייל.</p>
     <form id="form-commande" data-entete="הזמנה חדשה מהאתר של אוולין עזריה" novalidate>
       <div class="deux">
         <div><label for="nom">שם מלא</label><input id="nom" name="nom" required autocomplete="name"></div>
@@ -141,7 +141,9 @@
       <label for="message">פרטים נוספים (סוג האירוע, מספר אורחים, אלרגיות…)</label>
       <textarea id="message" name="message" rows="4"></textarea>
       <button type="submit" class="bouton">שליחת ההזמנה בוואטסאפ</button>
-      <p class="petit">וואטסאפ ייפתח עם ההזמנה כבר כתובה, רק ללחוץ על שליחה. אוולין תחזור אליכם לאישור ההזמנה והמחיר.</p>
+      <button type="button" id="btn-email" class="bouton ligne" data-ok="תודה! הבקשה נשלחה באימייל. אוולין תחזור אליכם בהקדם." data-err="השליחה לא הצליחה. נסו שוב או שלחו בוואטסאפ." data-envoi="שולח…">או שליחה באימייל</button>
+      <p class="statut" id="statut-email" role="status" aria-live="polite"></p>
+      <p class="petit">בוואטסאפ ההזמנה כבר כתובה, רק ללחוץ על שליחה. אפשר גם לשלוח באימייל. אוולין תחזור אליכם לאישור ההזמנה והמחיר.</p>
     </form>
   </div>
 </section>
